@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><img src="https://gocart-gs.vercel.app/favicon.ico" width="20" height="20" alt="Shoply Favicon">
+ 
    Shoply</h1>
   <p>
     multi-vendor e-commerce platform built with Next.js and Tailwind CSS.
