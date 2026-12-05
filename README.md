@@ -4,10 +4,7 @@
   <p>
     multi-vendor e-commerce platform built with Next.js and Tailwind CSS.
   </p>
-  <p>
-    Shoply, created by Sofia Ati Allah. Includes code from GoCart by GreatStack (MIT License), see <a href="THIRD-PARTY-LICENSES.md">THIRD-PARTY-LICENSES.md</a>.
-  </p>
- 
+
 </div>
 
 ---
